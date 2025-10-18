@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Payroll Calculator</string>
+    <string name="app_title">Payroll Calculator</string>
+    
+    <!-- Input Section -->
+    <string name="input_section">Input</string>
+    <string name="hours_worked_hint">Hours Worked</string>
+    <string name="hourly_rate_hint">Hourly Rate ($)</string>
+    <string name="tax_rate_hint">Tax Rate (decimal)</string>
+    <string name="calculate_button">Calculate</string>
+    
+    <!-- Results Section -->
+    <string name="results_section">Results</string>
+    <string name="pay_label">Pay:</string>
+    <string name="overtime_pay_label">Overtime Pay:</string>
+    <string name="total_pay_label">Total Pay:</string>
+    <string name="tax_label">Tax:</string>
+    
+    <!-- About Section -->
+    <string name="about_title">About</string>
+    <string name="student_name_label">Student Name:</string>
+    <string name="student_id_label">Student ID:</string>
+    <string name="about_menu">About</string>
+</resources>
